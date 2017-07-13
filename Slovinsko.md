@@ -1,1 +1,1 @@
-![](https://github.com/chromyd/vacation/blob/master/img/savica.jpg)
+[[https://github.com/chromyd/vacation/blob/master/img/savica.jpg]]
