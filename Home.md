@@ -1,1 +1,11 @@
-Welcome to the vacation wiki!
+Nejdražší Přítulko!
+
+dostává se ti do ruky katalog pro výběr naší společné dovolené. Je speciálně vybrán jen pro nás dva, tak doufám, že si vybereme k oboustranné spokojenosti.
+
+Prohlížet si stránky můžeš výběrem na pravé straně.
+
+Tipy na dovolenou, které ale nejsou pro letošek příliš reálné, jsou označeny značkou 2018.
+
+Miluju Tě :heart: 
+
+Tvůj :bear:
