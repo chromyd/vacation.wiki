@@ -8,4 +8,4 @@ Tipy na dovolenou, které ale nejsou pro letošek příliš reálné, jsou ozna�
 
 Miluju Tě :heart: 
 
-Tvůj Medvídek :feet: :paw_prints:
+Tvůj Medvídek :feet:
