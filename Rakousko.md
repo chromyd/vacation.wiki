@@ -6,4 +6,4 @@
 
 ## Bonus
 Ano i tahle dovča má v sobě bonusek! Už tušíš, o co by mohlo jít? :smile: Pokud si vzpomínáš na nedokončenou túru druhý den, tak vzpomínáš dobře! :+1:
-Tenhle bonus se jmenuje "Přijmi výzvu a postav se svému strachu!"
+Tenhle bonus se jmenuje "**Přijmi výzvu a postav se svému strachu!**" a doufám, že oceníš tu možnost vynahradit si, o co jsme poprvé přišli. Ale samozřejmě pouze pokud sama chceš!!
