@@ -1,4 +1,11 @@
-## Důvod proč až 2018
+# Dvě dovolené v jedné
+Přesně to spojuje Lago di Garda:
+- dovolená u vody
+- dovolená v horách
+
+[[http://www.telegraph.co.uk/content/dam/Travel/leadAssets/21/63/Trentino-Lake-Gard_2163169a-large.jpg]]
+
+### Důvod proč až 2018
 Na Lago di Garda je dovolená **aktivní**. To znamená mix aktivit jako:
 - turistika
 - vodní sporty:
