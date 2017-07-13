@@ -1,2 +1,8 @@
 # Island
-Jediná destinace v nabídce pro Bobetku která je dosažitelná pouze letecky. Pochopitelně, vždyť se jedná o ostrov.
+Přiznám se, že mě k této nabídce v katalogu inspirovali dvě věci:
+1. Film Walter Mitty a jeho tajný život (viz obrázek nahoře)
+1. Tvoje záliba v nabídkách Last Minute - to je přesně ono, jak se na Island dostat!
+
+Je to nádherná země gejzírů, sopek a fjordů, jako stvořená pro letní turistiku.
+
+<img src="http://images2.static-bluray.com/reviews/9786_4.jpg" width="500">
