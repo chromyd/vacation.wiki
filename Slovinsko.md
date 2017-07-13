@@ -1,0 +1,1 @@
+![](vacation/img/savica.jpg)
