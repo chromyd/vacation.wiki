@@ -3,3 +3,5 @@ Přehled destinací pro :heart:
 * Slovinsko
 * Island
 * Slovensko
+* Bahamy
+* USA (2018)
