@@ -8,3 +8,4 @@ Je to nádherná země gejzírů, sopek a fjordů, jako stvořená pro letní tu
 <img src="http://clubstrannik.ru/uploads/hiking_slide/74/8e17b-7471311274_a99fd3fe03_b.jpg" width="500">
 
 <img src="https://guidetoiceland.is/image/283724/x/0/pictures-of-volcanoes-in-iceland-13.jpg" width="500">
+<img src="https://www.icelandtravel.is/servlet/file/store5085/item781909/version2/fileservice3983/781909_3983_preview.jpg" width="500">
