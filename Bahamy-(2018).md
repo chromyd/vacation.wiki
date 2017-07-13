@@ -7,6 +7,6 @@ No řekni - není přesně tohle Tvůj dávný nevyslovený sen? :smiley:
 
 ### Důvod proč až 2018
 
-Popravdě řečeno mě to šnorchlování se žraloky až tak moc neláká, i když to video je super. Ale jsou to lidi, co umí fakt dobře šnorchlovat, což by pro nás bylo asi stejně těžké, jako jezdit takhle na kole (na to video se určitě koukni, to bere dech):
+Popravdě řečeno mě to šnorchlování se žraloky až tak moc neláká, i když to video je super. Ale jsou to lidi, co umí fakt dobře šnorchlovat, což by pro nás bylo asi stejně těžké, jako jezdit takhle na kole (i na tohle video se určitě koukni, to bere dech):
 
 [![Sleduj](https://img.youtube.com/vi/xQ_IQS3VKjA/0.jpg)](http://www.youtube.com/watch?v=xQ_IQS3VKjA&t=1m20s)
