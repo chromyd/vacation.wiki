@@ -1,7 +1,7 @@
 # Dvě dovolené v jedné
 Přesně to spojuje Lago di Garda:
-- dovolená u vody
-- dovolená v horách
+- dovolenou u vody
+- dovolenou v horách
 
 [[http://www.telegraph.co.uk/content/dam/Travel/leadAssets/21/63/Trentino-Lake-Gard_2163169a-large.jpg]]
 
