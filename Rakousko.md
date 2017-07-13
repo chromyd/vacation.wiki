@@ -8,4 +8,5 @@
 Ano i tahle dovča v sobě skrývá bonusek! Už tušíš, o co by mohlo jít? :smile: Pokud si vzpomínáš na nedokončenou túru druhý den, tak vzpomínáš dobře! :+1:
 Tenhle bonus se jmenuje
 > Přijmi výzvu a postav se svému strachu!
+
 Ale samozřejmě pouze pokud sama chceš!!
