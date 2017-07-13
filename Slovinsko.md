@@ -5,3 +5,7 @@ Tak tohle známe, napadne Tě asi jako první. Není tomu docela tak. Nabídka j
 - na [Bovški Gamsovec (2392 m)](https://www.outdooractive.com/de/wanderung/slowenien/bovski-gamsovec-2392-m/22751496/)
 <img src="https://github.com/chromyd/vacation/blob/master/img/savica.jpg" height="500">
 <img src="https://github.com/chromyd/vacation/blob/master/img/soca1.jpg" height="500">
+
+## Bonus
+To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nepodnikli jednodenní výlet do Benátek! Je to z Julských Alp asi 2,5 hodiny cesty autem a pak už nás čeká město na moři, gondoly, italská renesance.
+[[https://s-media-cache-ak0.pinimg.com/originals/bc/ca/be/bccabefcfb5efe5eda005bb0e809b455.jpg]]
