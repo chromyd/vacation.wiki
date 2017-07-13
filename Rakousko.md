@@ -5,8 +5,8 @@
 <img src="https://media05.regionaut.meinbezirk.at/2011/08/29/711913_web.jpg" height="300">
 
 ## Bonus
-Ano i tahle dovča v sobě skrývá bonusek! Už tušíš, o co by mohlo jít? :smile: Pokud si vzpomínáš na nedokončenou túru druhý den, tak vzpomínáš dobře! :+1:  
+Ano i tahle dovča v sobě skrývá bonusek! Už tušíš, o co by mohlo jít? :smile: Pokud si vzpomínáš na naši nedokončenou túru druhý den, tak vzpomínáš dobře! :+1:  
 Tenhle bonus se jmenuje
 > Přijmi výzvu a postav se svému strachu!
 
-Ale samozřejmě pouze pokud sama chceš!!
+Ale samozřejmě pouze pokud sama opravdu chceš!!
