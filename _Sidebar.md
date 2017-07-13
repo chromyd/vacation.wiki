@@ -1,7 +1,7 @@
 Přehled destinací pro :heart: 
 * Rakousko
 * Slovinsko
-* Island
+* Island (2018)
 * Slovensko
-* Bahamy
+* Bahamy (2018)
 * USA (2018)
