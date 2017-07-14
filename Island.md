@@ -13,8 +13,9 @@ Island je nádherná země gejzírů, fjordů a sopek, jako stvořená pro letn�
 ## Links
 ### Ubytování
 - https://www.tripadvisor.de/Hotel_Review-g315850-d3806133-Reviews-Glacier_View_Guesthouse-Kirkjubaejarklaustur_South_Region.html
-- pod stanem (prakticky bez omezení)
+- pod stanem (lépe v kempu, např. http://tjalda.is/en/korpudalur/ .. od 14 osobonocí se vyplatí Campingcard, více [zde](http://www.thomasguthmann.de/weltreise/laender/island/kostenlos-bzw-wildzelten-island-gibt-es-ein-jedermannsrecht/))
 
 ### Program
 - https://guidetoiceland.is/book-holiday-trips/8-day-self-drive-tour-circle-of-iceland
 - http://www.whalewatchingakureyri.is/
+- [MTB na Islandu](https://github.com/chromyd/vacation/blob/master/doc/Island.pdf)
