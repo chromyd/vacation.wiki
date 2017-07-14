@@ -9,3 +9,9 @@ Island je nádherná země gejzírů, fjordů a sopek, jako stvořená pro letn�
 <img src="http://www.globtroter.pl/zdjecia/islandia/b207023_islandia_haukadalur_geysir.jpg" width="550">
 <img src="https://www.icelandtravel.is/servlet/file/store5085/item781909/version2/fileservice3983/781909_3983_preview.jpg" width="550">
 <img src="http://www.laeknabladid.is/media/2015-februar/u10-fig4.jpg" width="550">
+
+## Links
+### Ubytování
+https://www.tripadvisor.de/Hotel_Review-g315850-d3806133-Reviews-Glacier_View_Guesthouse-Kirkjubaejarklaustur_South_Region.html
+### Program
+[[https://guidetoiceland.is/book-holiday-trips/8-day-self-drive-tour-circle-of-iceland]]
