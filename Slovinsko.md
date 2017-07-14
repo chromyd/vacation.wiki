@@ -13,4 +13,3 @@ To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nenavštív
 
 ## Links
 - [[http://slovinskem.cz/zajimava-mista]]
-- [MTB na Islandu](https://github.com/chromyd/vacation/blob/master/doc/Island.pdf)
