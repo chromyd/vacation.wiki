@@ -12,5 +12,5 @@ To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nenavštív
 [[https://s-media-cache-ak0.pinimg.com/originals/bc/ca/be/bccabefcfb5efe5eda005bb0e809b455.jpg]]
 
 ## Links
-[[http://slovinskem.cz/zajimava-mista]]
-[MTB na Islandu](https://github.com/chromyd/vacation/blob/master/img/Island.pdf)
+- [[http://slovinskem.cz/zajimava-mista]]
+- [MTB na Islandu](https://github.com/chromyd/vacation/blob/master/doc/Island.pdf)
