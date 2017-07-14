@@ -12,6 +12,9 @@ Island je nádherná země gejzírů, fjordů a sopek, jako stvořená pro letn�
 
 ## Links
 ### Ubytování
-https://www.tripadvisor.de/Hotel_Review-g315850-d3806133-Reviews-Glacier_View_Guesthouse-Kirkjubaejarklaustur_South_Region.html
+- https://www.tripadvisor.de/Hotel_Review-g315850-d3806133-Reviews-Glacier_View_Guesthouse-Kirkjubaejarklaustur_South_Region.html
+- pod stanem (prakticky bez omezení)
+
 ### Program
-https://guidetoiceland.is/book-holiday-trips/8-day-self-drive-tour-circle-of-iceland
+- https://guidetoiceland.is/book-holiday-trips/8-day-self-drive-tour-circle-of-iceland
+- http://www.whalewatchingakureyri.is/
