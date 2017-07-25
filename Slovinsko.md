@@ -14,6 +14,7 @@
 | |Ruská kaple|
 | |Das heidnische Mädchen|
 | |jiná túra|
+
 Tipy:
 https://www.kranjska-gora.si/de/sehenswurdigkeiten
 ### Údolí Soči
