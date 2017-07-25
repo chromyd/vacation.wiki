@@ -2,22 +2,18 @@
 ## Itinerář 
 ### Kranjska Gora
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 |Den | Program |
 |----|---------|
-|26.7.|Zelenci / Jezero Jasna / Ruská kaple |
+|26.7.|Zelenci / Jezero Jasna |
 |27.7.|Bovški Gamsovec? |
 |28.7.|Bohijnské jezero? |
 |29.7.|Bled & soutěska Vingtar ? |
 |30.7.| ... |
 |31.7.| ... |
 |1.8.| odjezd do Benátek |
-|*|zzz|
-
+| |Ruská kaple|
+| |Das heidnische Mädchen|
+| |jiná túra|
 Tipy:
 https://www.kranjska-gora.si/de/sehenswurdigkeiten
 ### Údolí Soči
