@@ -6,6 +6,12 @@ Tak tohle známe, napadne Tě asi jako první. Není tomu docela tak. Nabídka j
 <img src="https://github.com/chromyd/vacation/blob/master/img/savica.jpg" height="500">
 <img src="https://github.com/chromyd/vacation/blob/master/img/soca1.jpg" height="500">
 
+## Itinerář 
+### Kranjska Gora
+
+Tipy:
+https://www.kranjska-gora.si/de/sehenswurdigkeiten
+### Údolí Soči
 ## Bonus
 To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nenavštívili perlu Středomoří - **Benátky**! Je to z Julských Alp asi 2,5 hodiny cesty autem a pak už nás čeká město na moři, gondoly, italská renesance. Nejkrásnější jednodenní výlet jaký si umíš představit.
 
