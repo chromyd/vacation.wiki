@@ -1,6 +1,7 @@
 # Julské Alpy
 ## Itinerář 
 ### Kranjska Gora
+
 |Den | Program |
 ----------------
 |1|Zelenci|
@@ -10,6 +11,7 @@
 |5| ... |
 |6| ... |
 |*|zzz|
+
 Tipy:
 https://www.kranjska-gora.si/de/sehenswurdigkeiten
 ### Údolí Soči
