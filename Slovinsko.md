@@ -8,7 +8,7 @@
 | Content Cell  | Content Cell  |
 
 |Den | Program |
-----------------
+|----|---------|
 |1|Zelenci|
 |2|Bovški Gamsovec? |
 |3|Bohijnské jezero? |
