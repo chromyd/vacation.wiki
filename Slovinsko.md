@@ -2,6 +2,11 @@
 ## Itinerář 
 ### Kranjska Gora
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 |Den | Program |
 ----------------
 |1|Zelenci|
