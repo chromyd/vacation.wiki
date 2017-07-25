@@ -9,12 +9,13 @@
 
 |Den | Program |
 |----|---------|
-|1|Zelenci|
-|2|Bovški Gamsovec? |
-|3|Bohijnské jezero? |
-|4|Bled & Vingtar ? |
-|5| ... |
-|6| ... |
+|26.7.|Zelenci / Jezero Jasna / Ruská kaple |
+|27.7.|Bovški Gamsovec? |
+|28.7.|Bohijnské jezero? |
+|29.7.|Bled & soutěska Vingtar ? |
+|30.7.| ... |
+|31.7.| ... |
+|1.8.| odjezd do Benátek |
 |*|zzz|
 
 Tipy:
