@@ -1,4 +1,20 @@
 # Julské Alpy
+## Itinerář 
+### Kranjska Gora
+|Den | Program |
+----------------
+|1|Zelenci|
+|2|Bovški Gamsovec? |
+|3|Bohijnské jezero? |
+|4|Bled & Vingtar ? |
+|5| ... |
+|6| ... |
+|*|zzz|
+Tipy:
+https://www.kranjska-gora.si/de/sehenswurdigkeiten
+### Údolí Soči
+
+## Nabídka v katalogu
 Tak tohle známe, napadne Tě asi jako první. Není tomu docela tak. Nabídka je na ubytování v horách a pěší túry v Triglavském národním parku, například:
 - kolem [Bohijnského jezera](https://www.outdooractive.com/de/wanderung/slowenien/bohinjsko-jezero-umrundung-und-wasserfall-savica/12743354), foto vlevo
 - podél [Soči](https://www.outdooractive.com/de/wanderung/slowenien/soska-pot--entlang-der-soca-von-der-quelle-bis-zum-penzion-gasthaus-klin/17532425), foto vpravo
@@ -6,12 +22,7 @@ Tak tohle známe, napadne Tě asi jako první. Není tomu docela tak. Nabídka j
 <img src="https://github.com/chromyd/vacation/blob/master/img/savica.jpg" height="500">
 <img src="https://github.com/chromyd/vacation/blob/master/img/soca1.jpg" height="500">
 
-## Itinerář 
-### Kranjska Gora
 
-Tipy:
-https://www.kranjska-gora.si/de/sehenswurdigkeiten
-### Údolí Soči
 ## Bonus
 To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nenavštívili perlu Středomoří - **Benátky**! Je to z Julských Alp asi 2,5 hodiny cesty autem a pak už nás čeká město na moři, gondoly, italská renesance. Nejkrásnější jednodenní výlet jaký si umíš představit.
 
