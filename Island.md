@@ -4,6 +4,9 @@ Přiznám se, že mě k této nabídce v katalogu inspirovali dvě věci:
 1. Tvoje záliba v nabídkách Last Minute - to je přesně ono, jak se na Island dostat!
 
 Island je nádherná země gejzírů, fjordů a sopek, jako stvořená pro letní turistiku. Tady je článek s nápady, co podniknout během [8-denní dovolené na Islandu](https://guidetoiceland.is/you-guide/what-to-do-with-8-days-in-iceland), což mi zároveň přijde i jako ideální délka.
+## Aktualizace
+Délka 10 dnů.
+Přejezd pustinou po F35.
 
 <img src="http://clubstrannik.ru/uploads/hiking_slide/74/8e17b-7471311274_a99fd3fe03_b.jpg" width="550">
 <img src="http://www.globtroter.pl/zdjecia/islandia/b207023_islandia_haukadalur_geysir.jpg" width="550">
