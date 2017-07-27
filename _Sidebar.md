@@ -5,4 +5,4 @@ Přehled destinací pro :heart:
 * [[Slovensko]]
 * [[Bahamy (2028)]]
 * [[Itálie (2018)]]
-* [[USA (2019)]]
+* [[USA (2024)]]
