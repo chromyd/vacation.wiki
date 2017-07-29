@@ -9,13 +9,13 @@
 |28.7.|Bohijnské jezero |
 |29.7.|Mala Mojstrovka / Ruská kaple |
 |30.7.|soutěska Vingtar / relax Bohijnské jezero / v případě nudy Korita Mostnice |
-|31.7.| ??? / Jezero Jasna |
+|31.7.| horská túra / Jezero Jasna |
 |1.8.| odjezd do Benátek |
 
 
 Tipy:
-https://www.kranjska-gora.si/de/sehenswurdigkeiten
-[Fantastické ubytování Bohinj](https://www.booking.com/hotel/si/pocitniska-hisa-ukanc.cs.html)
+- https://www.kranjska-gora.si/de/sehenswurdigkeiten
+- [Fantastické ubytování Bohinj](https://www.booking.com/hotel/si/pocitniska-hisa-ukanc.cs.html)
 ### Údolí Soči
 
 ## Nabídka v katalogu
