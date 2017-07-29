@@ -17,6 +17,7 @@
 
 Tipy:
 https://www.kranjska-gora.si/de/sehenswurdigkeiten
+[Fantastické ubytování Bohinj](https://www.booking.com/hotel/si/pocitniska-hisa-ukanc.cs.html)
 ### Údolí Soči
 
 ## Nabídka v katalogu
