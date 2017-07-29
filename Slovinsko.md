@@ -4,16 +4,14 @@
 
 |Den | Program |
 |----|---------|
-|26.7.|Zelenci / Jezero Jasna |
+|26.7.|Zelenci |
 |27.7.|Bovški Gamsovec |
 |28.7.|Bohijnské jezero |
-|29.7.|Bled & soutěska Vingtar |
-|30.7.| |
-|31.7.| |
+|29.7.|Mala Mojstrovka / Ruská kaple |
+|30.7.|soutěska Vingtar / relax Bohijnské jezero / v případě nudy Korita Mostnice |
+|31.7.| ??? / Jezero Jasna |
 |1.8.| odjezd do Benátek |
-| |Ruská kaple|
-| |Das heidnische Mädchen|
-| |jiná túra|
+
 
 Tipy:
 https://www.kranjska-gora.si/de/sehenswurdigkeiten
