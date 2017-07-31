@@ -6,9 +6,9 @@
 |----|---------|
 |26.7.|Zelenci |
 |27.7.|Bovški Gamsovec |
-|28.7.|Bohijnské jezero |
+|28.7.|Bohinjské jezero |
 |29.7.|Mala Mojstrovka / Ruská kaple |
-|30.7.|Korita Mostnice / relax Bohijnské jezero /  soutěska Vintgar |
+|30.7.|Korita Mostnice / relax Bohinjské jezero /  soutěska Vintgar |
 |31.7.| Slap Martuljek / Jezero Jasna |
 |1.8.| odjezd do Benátek |
 
@@ -20,7 +20,7 @@ Tipy:
 
 ## Nabídka v katalogu
 Tak tohle známe, napadne Tě asi jako první. Není tomu docela tak. Nabídka je na ubytování v horách a pěší túry v Triglavském národním parku, například:
-- kolem [Bohijnského jezera](https://www.outdooractive.com/de/wanderung/slowenien/bohinjsko-jezero-umrundung-und-wasserfall-savica/12743354), foto vlevo
+- kolem [Bohinjského jezera](https://www.outdooractive.com/de/wanderung/slowenien/bohinjsko-jezero-umrundung-und-wasserfall-savica/12743354), foto vlevo
 - podél [Soči](https://www.outdooractive.com/de/wanderung/slowenien/soska-pot--entlang-der-soca-von-der-quelle-bis-zum-penzion-gasthaus-klin/17532425), foto vpravo
 - na [Bovški Gamsovec (2392 m)](https://www.outdooractive.com/de/wanderung/slowenien/bovski-gamsovec-2392-m/22751496/)
 <img src="https://github.com/chromyd/vacation/blob/master/img/savica.jpg" height="500">
