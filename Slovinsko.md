@@ -8,8 +8,8 @@
 |27.7.|Bovški Gamsovec |
 |28.7.|Bohijnské jezero |
 |29.7.|Mala Mojstrovka / Ruská kaple |
-|30.7.|soutěska Vingtar / relax Bohijnské jezero / v případě nudy Korita Mostnice |
-|31.7.| horská túra / Jezero Jasna |
+|30.7.|Korita Mostnice / relax Bohijnské jezero /  soutěska Vintgar |
+|31.7.| Slap Martuljek / Jezero Jasna |
 |1.8.| odjezd do Benátek |
 
 
