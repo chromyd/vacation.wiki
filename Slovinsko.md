@@ -10,8 +10,10 @@
 |29.7.|Mala Mojstrovka / Ruská kaple |
 |30.7.|Korita Mostnice / relax Bohinjské jezero /  soutěska Vintgar |
 |31.7.| Slap Martuljek / Jezero Jasna |
-|1.8.| odjezd do Benátek |
-
+|1.8.| Benátky, noční romantika na gondole |
+|2.8.| Benátky, dóžecí palác |
+|3.8.| Slapa Kozjak a Tolminka |
+|4.8.| Grado (IT), *skutečný* relax u moře |
 
 Tipy:
 - https://www.kranjska-gora.si/de/sehenswurdigkeiten
