@@ -13,7 +13,7 @@
 |1.8.| Benátky, noční romantika na gondole |
 |2.8.| Benátky, dóžecí palác |
 |3.8.| Slapa Kozjak a Tolminka |
-|4.8.| Grado (IT), *skutečný* relax u moře |
+|4.8.| Grado (IT), **skutečný** relax u moře |
 
 Tipy:
 - https://www.kranjska-gora.si/de/sehenswurdigkeiten
