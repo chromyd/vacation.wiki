@@ -14,7 +14,7 @@
 |2.8.| Benátky, dóžecí palác |
 |3.8.| Slapa Kozjak a Tolminka |
 |4.8.| Památník Kobarid a relax na přírodním koupališti na Nadiže |
-|5.8.| Wassefallweg a Loferer Almenwelt :sun: |
+|5.8.| Wassefallweg a Loferer Almenwelt :sun-with-face: |
 |6.8.| Soutěsky Seisenbergklamm a Vorderkaserklamm|
 |7.8.| Výstup na Lausköpfe|
 
