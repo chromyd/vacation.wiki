@@ -13,7 +13,10 @@
 |1.8.| Benátky, noční romantika na gondole |
 |2.8.| Benátky, dóžecí palác |
 |3.8.| Slapa Kozjak a Tolminka |
-|4.8.| Grado (IT), **skutečný** relax u moře |
+|4.8.| Památník Kobarid a relax na přírodním koupališti na Nadiže |
+|5.8.| Wassefallweg a Loferer Almenwelt|
+|6.8.| Soutěsky Seisenbergklamm a Vorderkaserklamm|
+|7.8.| Výstup na Lausköpfe|
 
 Tipy:
 - https://www.kranjska-gora.si/de/sehenswurdigkeiten
