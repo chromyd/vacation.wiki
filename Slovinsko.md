@@ -3,19 +3,19 @@
 
 |Den | Program |Poznámka|Náročnost
 |----|---------|--|--|
-|26.7.|Zelenci |
-|27.7.|Bovški Gamsovec (!) - chce to vyjít o hodně dřív a počítat s dlouhou túrou, až po aklimatizaci|
-|28.7.|Bohinjské jezero |
-|29.7.|Mala Mojstrovka / Ruská kaple |
-|30.7.|Korita Mostnice / relax Bohinjské jezero /  soutěska Vintgar |
-|31.7.| Slap Martuljek / Jezero Jasna |
-|1.8.| Benátky, noční romantika na gondole |
-|2.8.| Benátky, dóžecí palác |
-|3.8.| Slapa Kozjak a Tolminka |
-|4.8.| Památník Kobarid a relax na přírodním koupališti na Nadiže |
-|5.8.| Wassefallweg a Loferer Almenwelt |
-|6.8.| Soutěsky Seisenbergklamm a Vorderkaserklamm|
-|7.8.| Výstup na Lausköpfe|
+|26.7.|Zelenci ||1|
+|27.7.|Bovški Gamsovec (!) - chce to vyjít o hodně dřív a počítat s dlouhou túrou, až po aklimatizaci||9|
+|28.7.|Bohinjské jezero |~20km|5|
+|29.7.|Mala Mojstrovka / Ruská kaple ||7|
+|30.7.|Korita Mostnice / relax Bohinjské jezero /  soutěska Vintgar ||3|
+|31.7.| Slap Martuljek / Jezero Jasna |příště s úvazkem kvůli ferratě na konci k vodp.|6|
+|1.8.| Benátky, San Marco Campanile a noční romantika na gondole |~12km|4|
+|2.8.| Benátky, dóžecí palác |~12km|4|
+|3.8.| Slapa Kozjak a Tolminka ||3|
+|4.8.| Památník Kobarid a relax na přírodním koupališti na Nadiže ||1|
+|5.8.| Wassefallweg a Loferer Almenwelt ||4|
+|6.8.| Soutěsky Seisenbergklamm a Vorderkaserklamm||2|
+|7.8.| Výstup na Lausköpfe||8|
 
 ### Kranjska Gora
 
