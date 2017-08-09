@@ -1,7 +1,7 @@
 # Julské Alpy
 ## Itinerář 2017
 
-|Den | Program |Poznámka|Náročnost
+|Den | Program |Poznámka|Obt.|
 |----|---------|--|--|
 |26.7.|Zelenci ||1|
 |27.7.|Bovški Gamsovec (!)|chce to vyjít o hodně dřív a počítat s dlouhou túrou, až po aklimatizaci|9|
