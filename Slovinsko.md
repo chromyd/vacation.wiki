@@ -44,6 +44,5 @@ To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nenavštív
 
 ## Links
 - http://slovinskem.cz/zajimava-mista
-- https://www.turistika.cz/slovinsko-22651/vylety
--- Triglavská jezera
--- Okno Prisank
+- https://www.turistika.cz/slovinsko-22651/vylety (Triglavská jezera, Okno Prisank)
+- http://pespoti.si (výborná stránka s mnoha výlety i s obtížností, slovinsky)
