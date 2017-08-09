@@ -1,6 +1,5 @@
 # Julské Alpy
-## Itinerář 
-### Kranjska Gora
+## Itinerář 2017
 
 |Den | Program |
 |----|---------|
@@ -14,9 +13,11 @@
 |2.8.| Benátky, dóžecí palác |
 |3.8.| Slapa Kozjak a Tolminka |
 |4.8.| Památník Kobarid a relax na přírodním koupališti na Nadiže |
-|5.8.| Wassefallweg a Loferer Almenwelt 🌞|
+|5.8.| Wassefallweg a Loferer Almenwelt |
 |6.8.| Soutěsky Seisenbergklamm a Vorderkaserklamm|
 |7.8.| Výstup na Lausköpfe|
+
+### Kranjska Gora
 
 Tipy:
 - https://www.kranjska-gora.si/de/sehenswurdigkeiten
@@ -43,4 +44,5 @@ To ale ještě není všechno! Co by to bylo za romantiku, kdybychom nenavštív
 - Výšlap na Krn http://www.vejslapy.cz/dovolena/slovinsko-2013/120-vystup-na-krn
 
 ## Links
-- [[http://slovinskem.cz/zajimava-mista]]
+- http://slovinskem.cz/zajimava-mista
+- https://www.turistika.cz/slovinsko-22651/vylety
