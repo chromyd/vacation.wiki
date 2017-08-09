@@ -4,7 +4,7 @@
 |Den | Program |Poznámka|Náročnost
 |----|---------|--|--|
 |26.7.|Zelenci ||1|
-|27.7.|Bovški Gamsovec (!) - chce to vyjít o hodně dřív a počítat s dlouhou túrou, až po aklimatizaci||9|
+|27.7.|Bovški Gamsovec (!)|chce to vyjít o hodně dřív a počítat s dlouhou túrou, až po aklimatizaci|9|
 |28.7.|Bohinjské jezero |~20km|5|
 |29.7.|Mala Mojstrovka / Ruská kaple ||7|
 |30.7.|Korita Mostnice / relax Bohinjské jezero /  soutěska Vintgar ||3|
