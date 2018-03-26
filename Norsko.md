@@ -1,0 +1,29 @@
+# Plánování
+
+Místa, která chceme vidět
+
+## Přítulka
+- zde přidej položky
+- a další (nejlépe s odkazem, jako u mě dole)
+
+## Medvídek
+- https://www.tripadvisor.com/Attraction_Review-g1034758-d3521544-Reviews-Saksa-Orsta_More_og_Romsdal_Western_Norway.html
+
+# Itinerář
+## Den 1 (21.7.)
+Přílet do Bergenu (11:05), Bryggen.
+## Den 2 (22.7.)
+## Den 3 (23.7.)
+## Den 4 (24.7.)
+## Den 5 (25.7.)
+## Den 6 (26.7.)
+## Den 7 (27.7.)
+## Den 8 (28.7.)
+## Den 9 (29.7.)
+## Den 10 (30.7.)
+## Den 11 (31.7.)
+## Den 12 (1.8.)
+## Den 13 (2.8.)
+## Den 14 (3.8.)
+## Den 15 (4.8.)
+Odlet z Bergenu (9:50)
