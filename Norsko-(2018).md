@@ -8,6 +8,7 @@ Místa, která chceme vidět
 
 ## Medvídek
 - https://www.tripadvisor.com/Attraction_Review-g1034758-d3521544-Reviews-Saksa-Orsta_More_og_Romsdal_Western_Norway.html
+- https://www.visitnorway.com/listings/the-unesco-nærøyfjord/12020/
 
 # Itinerář
 ## Den 1 (21.7.)
