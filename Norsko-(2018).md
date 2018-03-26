@@ -1,1 +1,0 @@
-http://www.mtbguide.cz/na-kole-pres-hory-udoli-a-fjordy-jizniho-norska/
