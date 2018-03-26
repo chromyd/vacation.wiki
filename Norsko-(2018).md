@@ -27,3 +27,6 @@ Přílet do Bergenu (11:05), Bryggen.
 ## Den 14 (3.8.)
 ## Den 15 (4.8.)
 Odlet z Bergenu (9:50)
+
+# Odkazy a inspirace
+- http://www.mtbguide.cz/na-kole-pres-hory-udoli-a-fjordy-jizniho-norska/
