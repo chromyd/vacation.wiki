@@ -33,3 +33,4 @@ Odlet z Bergenu (9:50)
 # Odkazy a inspirace
 - http://www.mtbguide.cz/na-kole-pres-hory-udoli-a-fjordy-jizniho-norska/
 - https://youtu.be/EmCzANPiCSc
+- https://www.minikinescapades.com/the-ultimate-road-trip-in-lofoten-itinerary-norway/
