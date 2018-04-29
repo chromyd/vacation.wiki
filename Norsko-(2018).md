@@ -34,3 +34,8 @@ Odlet z Bergenu (9:50)
 - http://www.mtbguide.cz/na-kole-pres-hory-udoli-a-fjordy-jizniho-norska/
 - https://youtu.be/EmCzANPiCSc
 - https://www.minikinescapades.com/the-ultimate-road-trip-in-lofoten-itinerary-norway/
+
+# Vybavení
+Boty:
+- http://www.motorradreisefuehrer.de/ein-schuh-und-seine-geschichte.html
+- http://www.scarpa.net/en/r-evolution-gtx.html
