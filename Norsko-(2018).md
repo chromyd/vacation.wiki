@@ -39,3 +39,4 @@ Odlet z Bergenu (9:50)
 Boty:
 - http://www.motorradreisefuehrer.de/ein-schuh-und-seine-geschichte.html
 - http://www.scarpa.net/en/r-evolution-gtx.html
+- http://www.wildnissport.de/meindl-toronto-gtx.html
