@@ -10,6 +10,7 @@ Místa, která chceme vidět
 - https://www.tripadvisor.com/Attraction_Review-g1034758-d3521544-Reviews-Saksa-Orsta_More_og_Romsdal_Western_Norway.html
 - https://www.visitnorway.com/listings/the-unesco-nærøyfjord/12020/
 - Route #55 Fortun*-Lom and Sognefjord, Skjolden near *
+- https://www.ucastnici.cz/norsko-bessegen-gjende-a-bessvatnet/foto
 # Itinerář
 ## Den 1 (21.7.)
 Přílet do Bergenu (11:05), Bryggen.
