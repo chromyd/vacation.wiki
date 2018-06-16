@@ -11,11 +11,13 @@ Místa, která chceme vidět
 - https://www.visitnorway.com/listings/the-unesco-nærøyfjord/12020/
 - Route #55 Fortun*-Lom and Sognefjord, Skjolden near *
 - https://www.ucastnici.cz/norsko-bessegen-gjende-a-bessvatnet/foto
+- Trondheim mototrasa: Trondheim, Nerskogen, Sunndal, Aursjøvegen, Eikesdal, Åndalsnes, Trollstigen, Valdal, Geiranger, Dalsnibba, Lom, Galdhøpiggen/Juvasshytta, Vågå, Blåhøe, Dovre and back to Trondheim
 # Itinerář
 ## Den 1 (21.7.)
 Přílet do Bergenu (11:05), Bryggen. Ubytování scandichotels.de, rezervace 415253222.
 ## Den 2 (22.7.)
 (?) Osterøy-Botnavatnet
+(?) Rallarvegen: Flåm-Haugastøl
 ## Den 3 (23.7.)
 ## Den 4 (24.7.)
 ## Den 5 (25.7.)
