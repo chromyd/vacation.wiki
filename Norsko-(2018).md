@@ -13,8 +13,9 @@ Místa, která chceme vidět
 - https://www.ucastnici.cz/norsko-bessegen-gjende-a-bessvatnet/foto
 # Itinerář
 ## Den 1 (21.7.)
-Přílet do Bergenu (11:05), Bryggen.
+Přílet do Bergenu (11:05), Bryggen. Ubytování scandichotels.de, rezervace 415253222.
 ## Den 2 (22.7.)
+(?) Osterøy-Botnavatnet
 ## Den 3 (23.7.)
 ## Den 4 (24.7.)
 ## Den 5 (25.7.)
