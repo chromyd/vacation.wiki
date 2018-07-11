@@ -3,8 +3,8 @@
 Místa, která chceme vidět
 
 ## Přítulka
-- zde přidej položky
-- a další (nejlépe s odkazem, jako u mě dole)
+- http://eaglesnacestach.cz/cesta-evropou/chaty-u-jezera-andervatnet/ "WILD CAMPING TIPS"
+
 
 ## Medvídek
 ### Musíme vidět
