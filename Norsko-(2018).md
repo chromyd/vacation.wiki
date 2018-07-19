@@ -21,8 +21,8 @@ Místa, která chceme vidět
 ## Den 1 (21.7.)
 Přílet do Bergenu (11:05), Bryggen. Ubytování scandichotels.de, rezervace 415253222.
 ## Den 2 (22.7.)
-(Vangsnes ~~ Balestrand - Vassenden)
-Bergen ~ Aurlandsvangen (avoid tunnel) ~ Gjende (384 km)
+- (Vangsnes ~~ Balestrand - Vassenden)
+- Bergen ~ Aurlandsvangen (avoid tunnel) ~ Gjende (384 km)
 ## Den 3 (23.7.)
 GJENDE - Oppdal (193 km)
 ## Den 4 (24.7.)
