@@ -23,7 +23,7 @@ Přílet do Bergenu (11:05), Bryggen. Ubytování scandichotels.de, rezervace 41
 ## Den 2 (22.7.)
 - Bergen ~ Aurlandsvangen (avoid tunnel) ~ Gjende (384 km)
 ## Den 3 (23.7.)
-[GJENDE](https://www.ucastnici.cz/norsko-bessegen-gjende-a-bessvatnet/foto) - Oppdal (193 km)
+[GJENDE](https://www.ucastnici.cz/norsko-bessegen-gjende-a-bessvatnet/foto) ^Veslfjellet - Oppdal (193 km)
 ## Den 4 (24.7.)
 Oppdal - Majavatn (417 km)
 ## Den 5 (25.7.)
