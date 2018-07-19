@@ -21,9 +21,10 @@ Místa, která chceme vidět
 ## Den 1 (21.7.)
 Přílet do Bergenu (11:05), Bryggen. Ubytování scandichotels.de, rezervace 415253222.
 ## Den 2 (22.7.)
-(?) Osterøy-Botnavatnet
-(?) Rallarvegen: Flåm-Haugastøl
+(Vangsnes ~~ Balestrand - Vassenden)
+Bergen ~ Aurlandsvangen (avoid tunnel) ~ Gjende (384 km)
 ## Den 3 (23.7.)
+GJENDE - Oppdal (193 km)
 ## Den 4 (24.7.)
 ## Den 5 (25.7.)
 ## Den 6 (26.7.)
@@ -36,7 +37,13 @@ Přílet do Bergenu (11:05), Bryggen. Ubytování scandichotels.de, rezervace 41
 ## Den 13 (2.8.)
 ## Den 14 (3.8.)
 ## Den 15 (4.8.)
+Pokud budeme dříve zpět:
+- Osterøy-Botnavatnet
+- Gudvangen (Nærøyfjord)
 Odlet z Bergenu (9:50)
+
+# Cyklostezka?
+(?) Rallarvegen: Flåm-Haugastøl
 
 # Odkazy a inspirace
 - http://www.mtbguide.cz/na-kole-pres-hory-udoli-a-fjordy-jizniho-norska/
