@@ -45,7 +45,10 @@ Pokud budeme dříve zpět:
 Odlet z Bergenu (9:50)
 
 # Senja
-Segla hike: Fjordgård -> Hesten
+- Segla hike: Fjordgård -> Hesten
+- Husfjellet - ze Skaland
+- Ånderdalsvatnet - z Tranøybotn kempu
+- Lonketind - z Stonglandseidet
 
 # Cyklostezka?
 (?) Rallarvegen: Flåm-Haugastøl
