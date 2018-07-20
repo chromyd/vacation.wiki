@@ -44,6 +44,9 @@ Pokud budeme dříve zpět:
 - Gudvangen (Nærøyfjord)
 Odlet z Bergenu (9:50)
 
+# Senja
+Segla hike: Fjordgård -> Hesten
+
 # Cyklostezka?
 (?) Rallarvegen: Flåm-Haugastøl
 
