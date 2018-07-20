@@ -47,7 +47,7 @@ Odlet z Bergenu (9:50)
 # Senja
 - Segla hike: Fjordgård -> Hesten
 - Husfjellet - ze Skaland
-- Ånderdalsvatnet - z Tranøybotn kempu
+- Ånderdalsvatnet - z Tranøybotn kempu - cíl Åndergammen!!
 - Lonketind - z Stonglandseidet
 - Dyrøya (evtl. s KTM)
 
