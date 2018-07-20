@@ -49,6 +49,7 @@ Odlet z Bergenu (9:50)
 - Husfjellet - ze Skaland
 - Ånderdalsvatnet - z Tranøybotn kempu
 - Lonketind - z Stonglandseidet
+- Dyrøya (evtl. s KTM)
 
 # Cyklostezka?
 (?) Rallarvegen: Flåm-Haugastøl
