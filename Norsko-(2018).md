@@ -16,7 +16,7 @@
 |1.8.|Zpět v Jotunheimen||
 |2.8.|Zdařený výstup na Veslfjellet||
 |3.8.|Návrat do Bergenu||
-|4.8.|Let do Frakfurtu||
+|4.8.|Let do Frankfurtu||
 # Plánování
 
 Místa, která chceme vidět
