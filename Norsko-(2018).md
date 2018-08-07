@@ -3,7 +3,7 @@
 |Den|Program|Extra|
 |---|-------|-----|
 |21.7.|Přílet Bergen, déšť ale neva<br/>late train but all good.. on the plain met a guy cycling from Oslo to Stuttgart, cider w Stu|![](https://kbr0yq.db.files.1drv.com/y4mdSXMl_Z8LOHQ73p5ra5mVtlMgGdEe7731RFrJ7wd9ibMSeTpWulg_0cJVMi1YH0dHHZKiIV-wL1kGhLyrkEJDvVpFa7O-xiJrUlBODAjGpihbI09rnKsm9U8f9tgpBbVX9aoMIH87id-9cZm9BnciGLh5NwA0wZ0ie-ebbDFr9v1zjnYjkV9fNqwQOZ3gOu3EppwcoBOvEKPs_HL0zsKaw?width=660&height=301&cropmode=none)|
-|22.7.|Do Jotunheimen|![](https://1drv.ms/u/s!AgRDX7zLVgYosUVUofruu9nKXLkN)https://goo.gl/maps/M8pWPHQdVvT2|
+|22.7.|Do Jotunheimen|![](https://nak6ma.db.files.1drv.com/y4m2bLWwrV9JfpQsUKB_Pp22gZrOK35cQ7vUsRFOpjRbaBwEOiAKwtlIQ_pdyZHde-yOtSFdK9AwFMNVkBSB9_fV5YWi2Sw1wJrdK1Kb_UU4luE0nIc6QVGZbmpaK1gH4QAF5YTYRnvKL1U_97CtWPfkSot-J_DmtGzAUJiq8NQq4YkofWVERrZyVwjH4T1zzY9NoLRzwA_kBfDVk4Slh291Q?width=660&height=371&cropmode=none)https://goo.gl/maps/M8pWPHQdVvT2|
 # Plánování
 
 Místa, která chceme vidět
