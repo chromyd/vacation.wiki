@@ -6,7 +6,7 @@
 |22.7.|Do Jotunheimen|![](https://nak6ma.db.files.1drv.com/y4m2bLWwrV9JfpQsUKB_Pp22gZrOK35cQ7vUsRFOpjRbaBwEOiAKwtlIQ_pdyZHde-yOtSFdK9AwFMNVkBSB9_fV5YWi2Sw1wJrdK1Kb_UU4luE0nIc6QVGZbmpaK1gH4QAF5YTYRnvKL1U_97CtWPfkSot-J_DmtGzAUJiq8NQq4YkofWVERrZyVwjH4T1zzY9NoLRzwA_kBfDVk4Slh291Q?width=660&height=371&cropmode=none)https://goo.gl/maps/M8pWPHQdVvT2|
 |23.7.|Nezdařený výstup na Veslfjellet|![](https://bs4t9g.db.files.1drv.com/y4mb6aBOwUomsqfNhD6yEEvMW9ufcEViDWqfnhLmehav2aEmCv7Kp7V73ke5ZlWWUJux0p6Nj7KAwttcuxQOEraolvxM2I8nzeWRUtsFi6kyUaycjG0Fu1pTR53SOcqoDKhgnicwXpkglj-_bnSO4dy8pKSgFdIMJdFTgy2sddmJMPpPjgjXD0O1ECZ39577FujtGZw5iWsXzP5soiH2egxDg?width=660&height=371&cropmode=none)|
 |24.7.|Dál na sever, trošku mokro za přívozem|https://goo.gl/maps/MQGxHnFy1WJ2|
-|25.7.|Přes polární kruh|https://goo.gl/maps/Z2ETchh4wfz|
+|25.7.|Přes polární kruh|![](https://ay54gq.db.files.1drv.com/y4mW6XGJf_LIkbvKDmoMmD7pUNOkOKE7HzZ8Htu1yiEkoTUXEVZ39nsx8n0CJ8A8hX4Dtp-seqTyetisOaBJLX0g19L1yNniJg1r5bl13At4sMeA3PB6yeZ-8kctGeoVwbIW3K4_3MTjHWX1lMDdWxKvVDTlgQky2zNLTAzWI5LXnVu4KN2nU6QLEFK5Ygh-RLH5-9AZ7P-Q8LoUXIKfp-pIA?width=660&height=495&cropmode=none)https://goo.gl/maps/Z2ETchh4wfz|
 |26.7.|Senja|https://goo.gl/maps/SENvdqsEPoy|
 # Plánování
 
