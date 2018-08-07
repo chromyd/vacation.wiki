@@ -2,7 +2,7 @@
 
 |Den|Program|Trasa|Foto|Memo|
 |---|-------|-----|----|----|
-|21.7.|Přílet Bergen, déšť ale neva| |![](https://kbr0yq.db.files.1drv.com/y4mdSXMl_Z8LOHQ73p5ra5mVtlMgGdEe7731RFrJ7wd9ibMSeTpWulg_0cJVMi1YH0dHHZKiIV-wL1kGhLyrkEJDvVpFa7O-xiJrUlBODAjGpihbI09rnKsm9U8f9tgpBbVX9aoMIH87id-9cZm9BnciGLh5NwA0wZ0ie-ebbDFr9v1zjnYjkV9fNqwQOZ3gOu3EppwcoBOvEKPs_HL0zsKaw?width=256&height=117&cropmode=none)|late train but all good.. on the plain met a guy cycling fronm Oslo to Stuttgart, cider w Stu|
+|21.7.|Přílet Bergen, déšť ale neva| |![](https://kbr0yq.db.files.1drv.com/y4mdSXMl_Z8LOHQ73p5ra5mVtlMgGdEe7731RFrJ7wd9ibMSeTpWulg_0cJVMi1YH0dHHZKiIV-wL1kGhLyrkEJDvVpFa7O-xiJrUlBODAjGpihbI09rnKsm9U8f9tgpBbVX9aoMIH87id-9cZm9BnciGLh5NwA0wZ0ie-ebbDFr9v1zjnYjkV9fNqwQOZ3gOu3EppwcoBOvEKPs_HL0zsKaw?width=660&height=301&cropmode=none)|late train but all good.. on the plain met a guy cycling fronm Oslo to Stuttgart, cider w Stu|
 |22.7.|Do Jotunheimen|https://goo.gl/maps/M8pWPHQdVvT2| | |
 # Plánování
 
