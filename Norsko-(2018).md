@@ -7,7 +7,7 @@
 |23.7.|Nezdařený výstup na Veslfjellet|![](https://bs4t9g.db.files.1drv.com/y4mb6aBOwUomsqfNhD6yEEvMW9ufcEViDWqfnhLmehav2aEmCv7Kp7V73ke5ZlWWUJux0p6Nj7KAwttcuxQOEraolvxM2I8nzeWRUtsFi6kyUaycjG0Fu1pTR53SOcqoDKhgnicwXpkglj-_bnSO4dy8pKSgFdIMJdFTgy2sddmJMPpPjgjXD0O1ECZ39577FujtGZw5iWsXzP5soiH2egxDg?width=660&height=371&cropmode=none)|
 |24.7.|Dál na sever, trošku mokro za přívozem|https://goo.gl/maps/MQGxHnFy1WJ2|
 |25.7.|Přes polární kruh|![](https://ay54gq.db.files.1drv.com/y4mW6XGJf_LIkbvKDmoMmD7pUNOkOKE7HzZ8Htu1yiEkoTUXEVZ39nsx8n0CJ8A8hX4Dtp-seqTyetisOaBJLX0g19L1yNniJg1r5bl13At4sMeA3PB6yeZ-8kctGeoVwbIW3K4_3MTjHWX1lMDdWxKvVDTlgQky2zNLTAzWI5LXnVu4KN2nU6QLEFK5Ygh-RLH5-9AZ7P-Q8LoUXIKfp-pIA?width=660&height=495&cropmode=none)https://goo.gl/maps/Z2ETchh4wfz|
-|26.7.|Senja|https://goo.gl/maps/SENvdqsEPoy|
+|26.7.|Senja|![](https://a7lymg.db.files.1drv.com/y4mrnRFIvHJqB62CepmQy8MUDn-Zg7YNpCikJtpUEuBkipIA6TC4scIYl0yZCqLaEzU5s3plYzz7dMOloBNI78BSUY2fqdLlzebyZPJV4ZXQgQKhMPG3HwT_Z3VSKUd4Ve6HAWcRKurfwrAw6nCR0YLG75b128oSDGlp1r3WP6a1T2-fHFqMsxBCOfSAomwOCwwswp6v3Ar0kTeMZnPQs8nqw?width=660&height=371&cropmode=none)https://goo.gl/maps/SENvdqsEPoy|
 # Plánování
 
 Místa, která chceme vidět
