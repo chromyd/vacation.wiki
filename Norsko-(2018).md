@@ -7,6 +7,7 @@
 |23.7.|Nezdařený výstup na Veslfjellet|![](https://bs4t9g.db.files.1drv.com/y4mb6aBOwUomsqfNhD6yEEvMW9ufcEViDWqfnhLmehav2aEmCv7Kp7V73ke5ZlWWUJux0p6Nj7KAwttcuxQOEraolvxM2I8nzeWRUtsFi6kyUaycjG0Fu1pTR53SOcqoDKhgnicwXpkglj-_bnSO4dy8pKSgFdIMJdFTgy2sddmJMPpPjgjXD0O1ECZ39577FujtGZw5iWsXzP5soiH2egxDg?width=660&height=371&cropmode=none)|
 |24.7.|Dál na sever, trošku mokro za přívozem|https://goo.gl/maps/MQGxHnFy1WJ2|
 |25.7.|Přes polární kruh|https://goo.gl/maps/Z2ETchh4wfz|
+|26.7.|Senja|https://goo.gl/maps/SENvdqsEPoy|
 # Plánování
 
 Místa, která chceme vidět
