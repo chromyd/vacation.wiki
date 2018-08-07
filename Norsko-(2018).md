@@ -2,7 +2,8 @@
 
 |Den|Program|Trasa|Foto|Secret|
 |---|-------|-----|----|----|
-|21.7.|Přílet Bergen| | | |
+|21.7.|Přílet Bergen, déšť ale neva| | | |
+|22.7.|Do Jotunheimen|https://goo.gl/maps/M8pWPHQdVvT2| | |
 # Plánování
 
 Místa, která chceme vidět
