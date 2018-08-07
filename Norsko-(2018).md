@@ -1,8 +1,8 @@
 # Skutečnost
 
-|Den|Program|Trasa|Foto|Secret|
+|Den|Program|Trasa|Foto|Memo|
 |---|-------|-----|----|----|
-|21.7.|Přílet Bergen, déšť ale neva| | | |
+|21.7.|Přílet Bergen, déšť ale neva| | |late train but all good.. on the plain met a guy cycling fronm Oslo to Stuttgart, cider w Stu|
 |22.7.|Do Jotunheimen|https://goo.gl/maps/M8pWPHQdVvT2| | |
 # Plánování
 
