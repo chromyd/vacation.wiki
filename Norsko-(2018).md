@@ -4,6 +4,7 @@
 |---|-------|-----|
 |21.7.|Přílet Bergen, déšť ale neva<br/>late train but all good.. on the plain met a guy cycling from Oslo to Stuttgart, cider w Stu|![](https://kbr0yq.db.files.1drv.com/y4mdSXMl_Z8LOHQ73p5ra5mVtlMgGdEe7731RFrJ7wd9ibMSeTpWulg_0cJVMi1YH0dHHZKiIV-wL1kGhLyrkEJDvVpFa7O-xiJrUlBODAjGpihbI09rnKsm9U8f9tgpBbVX9aoMIH87id-9cZm9BnciGLh5NwA0wZ0ie-ebbDFr9v1zjnYjkV9fNqwQOZ3gOu3EppwcoBOvEKPs_HL0zsKaw?width=660&height=301&cropmode=none)|
 |22.7.|Do Jotunheimen|![](https://nak6ma.db.files.1drv.com/y4m2bLWwrV9JfpQsUKB_Pp22gZrOK35cQ7vUsRFOpjRbaBwEOiAKwtlIQ_pdyZHde-yOtSFdK9AwFMNVkBSB9_fV5YWi2Sw1wJrdK1Kb_UU4luE0nIc6QVGZbmpaK1gH4QAF5YTYRnvKL1U_97CtWPfkSot-J_DmtGzAUJiq8NQq4YkofWVERrZyVwjH4T1zzY9NoLRzwA_kBfDVk4Slh291Q?width=660&height=371&cropmode=none)https://goo.gl/maps/M8pWPHQdVvT2|
+|23.7.|Nezdařený výstup na Veslfjellet|![](https://bs4t9g.db.files.1drv.com/y4mb6aBOwUomsqfNhD6yEEvMW9ufcEViDWqfnhLmehav2aEmCv7Kp7V73ke5ZlWWUJux0p6Nj7KAwttcuxQOEraolvxM2I8nzeWRUtsFi6kyUaycjG0Fu1pTR53SOcqoDKhgnicwXpkglj-_bnSO4dy8pKSgFdIMJdFTgy2sddmJMPpPjgjXD0O1ECZ39577FujtGZw5iWsXzP5soiH2egxDg?width=660&height=371&cropmode=none)|
 # Plánování
 
 Místa, která chceme vidět
