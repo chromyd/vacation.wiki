@@ -2,7 +2,7 @@
 
 |Den|Program|Trasa|Foto|
 |----------------------|
-|21.7.|Přílet Bergen|||
+|21.7.|Přílet Bergen| | |
 # Plánování
 
 Místa, která chceme vidět
