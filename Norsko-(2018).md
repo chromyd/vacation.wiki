@@ -7,8 +7,16 @@
 |23.7.|Nezdařený výstup na Veslfjellet|![](https://bs4t9g.db.files.1drv.com/y4mb6aBOwUomsqfNhD6yEEvMW9ufcEViDWqfnhLmehav2aEmCv7Kp7V73ke5ZlWWUJux0p6Nj7KAwttcuxQOEraolvxM2I8nzeWRUtsFi6kyUaycjG0Fu1pTR53SOcqoDKhgnicwXpkglj-_bnSO4dy8pKSgFdIMJdFTgy2sddmJMPpPjgjXD0O1ECZ39577FujtGZw5iWsXzP5soiH2egxDg?width=660&height=371&cropmode=none)|
 |24.7.|Dál na sever, trošku mokro za přívozem|https://goo.gl/maps/MQGxHnFy1WJ2|
 |25.7.|Přes polární kruh|![](https://ay54gq.db.files.1drv.com/y4mW6XGJf_LIkbvKDmoMmD7pUNOkOKE7HzZ8Htu1yiEkoTUXEVZ39nsx8n0CJ8A8hX4Dtp-seqTyetisOaBJLX0g19L1yNniJg1r5bl13At4sMeA3PB6yeZ-8kctGeoVwbIW3K4_3MTjHWX1lMDdWxKvVDTlgQky2zNLTAzWI5LXnVu4KN2nU6QLEFK5Ygh-RLH5-9AZ7P-Q8LoUXIKfp-pIA?width=660&height=495&cropmode=none)https://goo.gl/maps/Z2ETchh4wfz|
-|26.7.|Senja|![](https://a7lymg.db.files.1drv.com/y4mrnRFIvHJqB62CepmQy8MUDn-Zg7YNpCikJtpUEuBkipIA6TC4scIYl0yZCqLaEzU5s3plYzz7dMOloBNI78BSUY2fqdLlzebyZPJV4ZXQgQKhMPG3HwT_Z3VSKUd4Ve6HAWcRKurfwrAw6nCR0YLG75b128oSDGlp1r3WP6a1T2-fHFqMsxBCOfSAomwOCwwswp6v3Ar0kTeMZnPQs8nqw?width=660&height=371&cropmode=none)https://goo.gl/maps/SENvdqsEPoy|
-|27.7.|Senja|![](https://xrkgya.db.files.1drv.com/y4mHc_87w_4xr9z0gbpK02oNyv6MuTshfHLkt3y_SWo_yc_0Fno2qX0yElqnueXYKqD4bWZHxwj1YB84Qxjiz9knRLFGAd0aj4Q3Ef5X-7bois50VouFUh2nrpLH5HHELszOm4x96008F0zhw1q5jF1vCW7cbplgpJc5-5OnGUQQhZyr-o7DVZYZINq--h4uOiixliLJs9k5bMAqx3mOGj5IQ?width=660&height=371&cropmode=none)|
+|26.7.|Senja - Ånderdalen|![](https://a7lymg.db.files.1drv.com/y4mrnRFIvHJqB62CepmQy8MUDn-Zg7YNpCikJtpUEuBkipIA6TC4scIYl0yZCqLaEzU5s3plYzz7dMOloBNI78BSUY2fqdLlzebyZPJV4ZXQgQKhMPG3HwT_Z3VSKUd4Ve6HAWcRKurfwrAw6nCR0YLG75b128oSDGlp1r3WP6a1T2-fHFqMsxBCOfSAomwOCwwswp6v3Ar0kTeMZnPQs8nqw?width=660&height=371&cropmode=none)https://goo.gl/maps/SENvdqsEPoy|
+|27.7.|Senja - Ånderdalen|![](https://xrkgya.db.files.1drv.com/y4mHc_87w_4xr9z0gbpK02oNyv6MuTshfHLkt3y_SWo_yc_0Fno2qX0yElqnueXYKqD4bWZHxwj1YB84Qxjiz9knRLFGAd0aj4Q3Ef5X-7bois50VouFUh2nrpLH5HHELszOm4x96008F0zhw1q5jF1vCW7cbplgpJc5-5OnGUQQhZyr-o7DVZYZINq--h4uOiixliLJs9k5bMAqx3mOGj5IQ?width=660&height=371&cropmode=none)|
+|28.7.|Senja - Sukkertoppen|![]()|
+|29.7.|Lofoty!||
+|30.7.|Lofoty - Skrova, Kvalvika||
+|31.7.|Bodø a motel||
+|1.8.|Zpět v Jotunheimen||
+|2.8.|Zdařený výstup na Veslfjellet||
+|3.8.|Návrat do Bergenu||
+|4.8.|Let do Frakfurtu||
 # Plánování
 
 Místa, která chceme vidět
