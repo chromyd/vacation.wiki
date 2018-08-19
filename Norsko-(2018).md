@@ -13,7 +13,7 @@
 |26.7.|Senja - Ånderdalen|![](https://a7lymg.db.files.1drv.com/y4mrnRFIvHJqB62CepmQy8MUDn-Zg7YNpCikJtpUEuBkipIA6TC4scIYl0yZCqLaEzU5s3plYzz7dMOloBNI78BSUY2fqdLlzebyZPJV4ZXQgQKhMPG3HwT_Z3VSKUd4Ve6HAWcRKurfwrAw6nCR0YLG75b128oSDGlp1r3WP6a1T2-fHFqMsxBCOfSAomwOCwwswp6v3Ar0kTeMZnPQs8nqw?width=660&height=371&cropmode=none)https://goo.gl/maps/SENvdqsEPoy|
 |27.7.|Senja - Ånderdalen|![](https://xrkgya.db.files.1drv.com/y4mHc_87w_4xr9z0gbpK02oNyv6MuTshfHLkt3y_SWo_yc_0Fno2qX0yElqnueXYKqD4bWZHxwj1YB84Qxjiz9knRLFGAd0aj4Q3Ef5X-7bois50VouFUh2nrpLH5HHELszOm4x96008F0zhw1q5jF1vCW7cbplgpJc5-5OnGUQQhZyr-o7DVZYZINq--h4uOiixliLJs9k5bMAqx3mOGj5IQ?width=660&height=371&cropmode=none)https://goo.gl/maps/rUfGV4TdvM82|
 |28.7.|Senja - Sukkertoppen|![](http://dusan.freeshell.org/vibrant_senja.jpg)|
-|29.7.|Lofoty!|![](https://0ut6mq.db.files.1drv.com/y4mbywOQW1sxXv_67U12HX-bVJ1MLOFDCqsQ8oVz60g7yGcPcagsTV75pPmLIJRDa8VhPyUVv2r21kAD841Nl-uaV2ajC7P-3031cCKcv625o-IfJyJ_8buCcjYuxck5i7EU5tuJjMlx_1QlACaoB9vf1W38XPZptphOebY6Ab87O7aOt4FVX7uZJF1g-_BmQ6_Onq1FRa010dxG5Ix4VEImg?width=660&height=371&cropmode=none)|
+|29.7.|Lofoty!|![](https://0ut6mq.db.files.1drv.com/y4mbywOQW1sxXv_67U12HX-bVJ1MLOFDCqsQ8oVz60g7yGcPcagsTV75pPmLIJRDa8VhPyUVv2r21kAD841Nl-uaV2ajC7P-3031cCKcv625o-IfJyJ_8buCcjYuxck5i7EU5tuJjMlx_1QlACaoB9vf1W38XPZptphOebY6Ab87O7aOt4FVX7uZJF1g-_BmQ6_Onq1FRa010dxG5Ix4VEImg?width=660&height=371&cropmode=none)https://goo.gl/maps/b2prxuCQgvn|
 |30.7.|Lofoty - Skrova, Kvalvika||
 |31.7.|Bodø a motel||
 |1.8.|Zpět v Jotunheimen||
