@@ -16,10 +16,10 @@
 |29.7.|Lofoty!|![](https://0ut6mq.db.files.1drv.com/y4mbywOQW1sxXv_67U12HX-bVJ1MLOFDCqsQ8oVz60g7yGcPcagsTV75pPmLIJRDa8VhPyUVv2r21kAD841Nl-uaV2ajC7P-3031cCKcv625o-IfJyJ_8buCcjYuxck5i7EU5tuJjMlx_1QlACaoB9vf1W38XPZptphOebY6Ab87O7aOt4FVX7uZJF1g-_BmQ6_Onq1FRa010dxG5Ix4VEImg?width=660&height=371&cropmode=none)https://goo.gl/maps/b2prxuCQgvn|
 |30.7.|Lofoty - Skrova, Kvalvika|![](https://0usoxw.db.files.1drv.com/y4mUCB5JyB7twju738eYLgIdELScljEY4iUNCsRA7uSOux4ZvqbEFbD9TKAfbzY29Q2Q4NgsIc7EmfeimEeQdKSSDZV2dU113P6JE5CPW8-vM4bsUpBEguwLy3DPGIeaDeiTl4iVnmqbjBEQ7_yhaBsp_Fr3YMub5GxABlc1JcdK8aUQwEdIM3GCdrQ58vNjePhg6_f0yujCue999dnde4JMA?width=660&height=371&cropmode=none)https://goo.gl/maps/hfLjdk3JQns|
 |31.7.|Bodø a motel|![](https://zkry3g.db.files.1drv.com/y4mxPqEW84qFb7-oGGs0OEsdEmvxooFjLKdRBtF2C4Zz9R3Ipgfm3RF2jiarVdKezgmHDLFEZZ7fjwghvcTVLuITXVFQZ_M3PhqrADV8R2WCCXxmEdf6HxU1ZoMmf2rzaoZ0vYSmlX0epGXxETkcinng1k_OuJi_UJS-iiWFP3pKbopHv5e7J7uD2390Q7_7FLRp6Xo23_edZzeSDnaHucGHA?width=660&height=371&cropmode=none)https://goo.gl/maps/p3LTobGbtQo|
-|1.8.|Zpět v Jotunheimen|![]()|
-|2.8.|Zdařený výstup na Veslfjellet|![]()|
-|3.8.|Návrat do Bergenu|![]()|
-|4.8.|Let do Frankfurtu|![]()|
+|1.8.|Zpět v Jotunheimen|https://goo.gl/maps/r5Bkgboa8ux|
+|2.8.|Zdařený výstup na Veslfjellet|![](https://jxqwhq.db.files.1drv.com/y4m9XOv_GbAtYmVEVqewC-TCg1nxyR-NHCGowHoctwYa15WSXWtThYpfd4PzZuonoCpeOX85urBOPjeYbqBbHviJfihZmlSdev8X9ZFao7F1GJOA-fm64nH38vkZQBmmLrsdYJRgJ0miIs_1FL2Lo7Y8zpb5si4Dgtw63EPtr2DVrPzecSt2kP5F9mshUUBbUkd3tHdsV0AhaxyTWOMDG4xkw?width=660&height=371&cropmode=none)|
+|3.8.|Návrat do Bergenu||
+|4.8.|Let do Frankfurtu|![](https://jhrfjw.db.files.1drv.com/y4mPluCSZ9ueZmeEYGlUf1XH8l2IabF_9pRS_Y4IvJPDXVE-ySHUVvP7S_phif-qaalZ3eCNnODh3P1D1k5b4adzldgAoZy7lPwbHtJwwEMRFy7Boo4ZzWSI2XWF9R39NSm3EdUnmXt6lfTjyAIeJhuo1XyH4oPAQrLPNcJi_o52LIROjQbYZT5T_ujrMKFcAAR9xJkCTDSTorQzBz3K6XTRg?width=660&height=495&cropmode=none)|
 # Plánování
 
 Místa, která chceme vidět
