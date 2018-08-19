@@ -18,7 +18,7 @@
 |31.7.|Bodø a motel|![](https://zkry3g.db.files.1drv.com/y4mxPqEW84qFb7-oGGs0OEsdEmvxooFjLKdRBtF2C4Zz9R3Ipgfm3RF2jiarVdKezgmHDLFEZZ7fjwghvcTVLuITXVFQZ_M3PhqrADV8R2WCCXxmEdf6HxU1ZoMmf2rzaoZ0vYSmlX0epGXxETkcinng1k_OuJi_UJS-iiWFP3pKbopHv5e7J7uD2390Q7_7FLRp6Xo23_edZzeSDnaHucGHA?width=660&height=371&cropmode=none)https://goo.gl/maps/p3LTobGbtQo|
 |1.8.|Zpět v Jotunheimen|https://goo.gl/maps/r5Bkgboa8ux|
 |2.8.|Zdařený výstup na Veslfjellet|![](https://jxqwhq.db.files.1drv.com/y4m9XOv_GbAtYmVEVqewC-TCg1nxyR-NHCGowHoctwYa15WSXWtThYpfd4PzZuonoCpeOX85urBOPjeYbqBbHviJfihZmlSdev8X9ZFao7F1GJOA-fm64nH38vkZQBmmLrsdYJRgJ0miIs_1FL2Lo7Y8zpb5si4Dgtw63EPtr2DVrPzecSt2kP5F9mshUUBbUkd3tHdsV0AhaxyTWOMDG4xkw?width=660&height=371&cropmode=none)|
-|3.8.|Návrat do Bergenu||
+|3.8.|Návrat do Bergenu|https://goo.gl/maps/9apVgfnk4JM2|
 |4.8.|Let do Frankfurtu|![](https://jhrfjw.db.files.1drv.com/y4mPluCSZ9ueZmeEYGlUf1XH8l2IabF_9pRS_Y4IvJPDXVE-ySHUVvP7S_phif-qaalZ3eCNnODh3P1D1k5b4adzldgAoZy7lPwbHtJwwEMRFy7Boo4ZzWSI2XWF9R39NSm3EdUnmXt6lfTjyAIeJhuo1XyH4oPAQrLPNcJi_o52LIROjQbYZT5T_ujrMKFcAAR9xJkCTDSTorQzBz3K6XTRg?width=660&height=495&cropmode=none)|
 # Plánování
 
