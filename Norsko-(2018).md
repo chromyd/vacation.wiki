@@ -14,12 +14,12 @@
 |27.7.|Senja - Ånderdalen|![](https://xrkgya.db.files.1drv.com/y4mHc_87w_4xr9z0gbpK02oNyv6MuTshfHLkt3y_SWo_yc_0Fno2qX0yElqnueXYKqD4bWZHxwj1YB84Qxjiz9knRLFGAd0aj4Q3Ef5X-7bois50VouFUh2nrpLH5HHELszOm4x96008F0zhw1q5jF1vCW7cbplgpJc5-5OnGUQQhZyr-o7DVZYZINq--h4uOiixliLJs9k5bMAqx3mOGj5IQ?width=660&height=371&cropmode=none)https://goo.gl/maps/rUfGV4TdvM82|
 |28.7.|Senja - Sukkertoppen|![](http://dusan.freeshell.org/vibrant_senja.jpg)|
 |29.7.|Lofoty!|![](https://0ut6mq.db.files.1drv.com/y4mbywOQW1sxXv_67U12HX-bVJ1MLOFDCqsQ8oVz60g7yGcPcagsTV75pPmLIJRDa8VhPyUVv2r21kAD841Nl-uaV2ajC7P-3031cCKcv625o-IfJyJ_8buCcjYuxck5i7EU5tuJjMlx_1QlACaoB9vf1W38XPZptphOebY6Ab87O7aOt4FVX7uZJF1g-_BmQ6_Onq1FRa010dxG5Ix4VEImg?width=660&height=371&cropmode=none)https://goo.gl/maps/b2prxuCQgvn|
-|30.7.|Lofoty - Skrova, Kvalvika||
-|31.7.|Bodø a motel||
-|1.8.|Zpět v Jotunheimen||
-|2.8.|Zdařený výstup na Veslfjellet||
-|3.8.|Návrat do Bergenu||
-|4.8.|Let do Frankfurtu||
+|30.7.|Lofoty - Skrova, Kvalvika|![](https://0usoxw.db.files.1drv.com/y4mUCB5JyB7twju738eYLgIdELScljEY4iUNCsRA7uSOux4ZvqbEFbD9TKAfbzY29Q2Q4NgsIc7EmfeimEeQdKSSDZV2dU113P6JE5CPW8-vM4bsUpBEguwLy3DPGIeaDeiTl4iVnmqbjBEQ7_yhaBsp_Fr3YMub5GxABlc1JcdK8aUQwEdIM3GCdrQ58vNjePhg6_f0yujCue999dnde4JMA?width=660&height=371&cropmode=none)https://goo.gl/maps/hfLjdk3JQns|
+|31.7.|Bodø a motel|![](https://zkry3g.db.files.1drv.com/y4mxPqEW84qFb7-oGGs0OEsdEmvxooFjLKdRBtF2C4Zz9R3Ipgfm3RF2jiarVdKezgmHDLFEZZ7fjwghvcTVLuITXVFQZ_M3PhqrADV8R2WCCXxmEdf6HxU1ZoMmf2rzaoZ0vYSmlX0epGXxETkcinng1k_OuJi_UJS-iiWFP3pKbopHv5e7J7uD2390Q7_7FLRp6Xo23_edZzeSDnaHucGHA?width=660&height=371&cropmode=none)https://goo.gl/maps/p3LTobGbtQo|
+|1.8.|Zpět v Jotunheimen|![]()|
+|2.8.|Zdařený výstup na Veslfjellet|![]()|
+|3.8.|Návrat do Bergenu|![]()|
+|4.8.|Let do Frankfurtu|![]()|
 # Plánování
 
 Místa, která chceme vidět
