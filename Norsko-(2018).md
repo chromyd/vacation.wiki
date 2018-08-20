@@ -1,6 +1,8 @@
 # Příště
 - Jeskyně Trollkirka https://www.facebook.com/groups/182311422609389/permalink/234261444081053/
 - Trollheimen
+- Hardangervidda
+
 # Skutečnost
 
 |Den|Program|Extra|
