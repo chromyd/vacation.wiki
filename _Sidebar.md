@@ -1,9 +1,9 @@
 Přehled destinací pro :heart: 
 * [[Rakousko]]
-* [[Slovinsko]]
+* [[Slovinsko (2017)]]
 * [[Norsko (2018)]]
-* [[Island (2018)]]
+* [[Island]]
 * [[Slovensko]]
-* [[Bahamy (2028)]]
-* [[Itálie (2018)]]
+* [[Bahamy]]
+* [[Itálie]]
 * [[USA (2024)]]
