@@ -1,7 +1,8 @@
 Přehled destinací pro :heart: 
-* [[Rakousko]]
 * [[Slovinsko (2017)]]
 * [[Norsko (2018)]]
+* [[Švédsko (2019)]]
+* [[Rakousko]]
 * [[Island]]
 * [[Slovensko]]
 * [[Bahamy]]
