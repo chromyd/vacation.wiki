@@ -5,6 +5,6 @@ Přehled destinací pro :heart:
 * [[Rakousko]]
 * [[Island]]
 * [[Slovensko]]
-* [[Bahamy]]
+* [[Belgie]]
 * [[Itálie]]
 * [[USA (2024)]]
