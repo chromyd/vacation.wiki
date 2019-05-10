@@ -1,5 +1,6 @@
 # Tipy cestou
 |Tip|Popis|Odkazy|Cesta do/z Abiska|
+| --- | --- | --- | --- |
 |   |     | | vnitrozemská|
 |Storforsen| peřeje, přírodní rezervace | https://cs.wikipedia.org/wiki/Storforsen|pobřežní|
 # Odkazy
