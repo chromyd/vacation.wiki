@@ -1,3 +1,8 @@
+# Zařídit před odjezdem
+[ ] vybavení (spacáky, bundy, boty)
+[ ] registrace na most
+[ ] dárek Ju
+
 # Tipy cestou
 |Tip|Popis|Odkazy|Cesta do/z Abiska|
 | --- | --- | --- | --- |
