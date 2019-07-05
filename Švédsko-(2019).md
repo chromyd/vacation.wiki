@@ -3,6 +3,7 @@
 - [ ] registrace na most
 - [x] dárek Ju
 - [ ] seznam destinací cestou
+- [ ] seznam věcí co sbalit s sebou
 
 # Tipy cestou
 |Tip|Popis|Odkazy|Cesta do/z Abiska|
