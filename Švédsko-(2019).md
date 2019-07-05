@@ -2,7 +2,7 @@
 - [ ] vybavení (spacáky, bundy, boty)
 - [ ] registrace na most
 - [ ] dárek Ju
-- [ ] seznam destinací cestou
+- [ ] dokončit seznam destinací které chceme navštívit cestou
 - [ ] seznam věcí co sbalit s sebou
 
 # Tipy cestou
