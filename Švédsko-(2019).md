@@ -1,7 +1,7 @@
 # Zařídit před odjezdem
 - [ ] vybavení (spacáky, bundy, boty)
 - [ ] registrace na most
-- [x] dárek Ju
+- [ ] dárek Ju
 - [ ] seznam destinací cestou
 - [ ] seznam věcí co sbalit s sebou
 
