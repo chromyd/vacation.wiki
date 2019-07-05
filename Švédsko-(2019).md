@@ -1,5 +1,5 @@
 # Zařídit před odjezdem
-- [ ] vybavení (spacáky, bundy, boty)
+- [ ] dokoupit vybavení (spacáky, bundy, boty)
 - [ ] registrace na most
 - [ ] dárek Ju
 - [ ] dokončit seznam destinací které chceme navštívit cestou
