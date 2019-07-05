@@ -2,6 +2,7 @@
 - [ ] vybavení (spacáky, bundy, boty)
 - [ ] registrace na most
 - [x] dárek Ju
+- [ ] seznam destinací cestou
 
 # Tipy cestou
 |Tip|Popis|Odkazy|Cesta do/z Abiska|
