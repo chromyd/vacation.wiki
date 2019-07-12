@@ -13,6 +13,8 @@
 |Knäbäckshusens| pláž poblíž přírodního parku Stenshuvud, zajížďka ca 90km|pobřežní|Simrishamm|
 | Sandhammarens Strand | krásná pláž zajížďka ca 100km|pobřežní|Sandhammaren|
 | Tännforsen   |Vodopád Tännforsen je nejsilnějším vodopádem ve Švédsku. Najdete jej v blízkosti města Åre.|vnitrozemská|Åre|
+| Vättern | krásná pláž na jezeře|pobřežní|Varamon|
+
 # Odkazy
 - [Cestovatelský blog Kungsleden](http://www.ledvinovi.cz/?akce=076)
 - [Informace o stezce (PDF)](https://www.svenskaturistforeningen.se/app/uploads/2015/10/kingstrail-information.pdf) 🇬🇧 
