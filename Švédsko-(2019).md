@@ -1,8 +1,8 @@
 # Zařídit před odjezdem
-- [ ] dokoupit vybavení (spacáky, bundy, boty)
+- [x] dokoupit vybavení (spacáky, bundy, boty)
 - [ ] zjistit spojení z Abiska do Nikkaluokty (nebo opačně) a případně zakoupit jízdenky předem
-- [ ] registrace na most
-- [ ] dárek Ju
+- [x] registrace na most
+- [x] dárek Ju
 - [ ] dokončit seznam destinací které chceme navštívit cestou
 - [ ] seznam věcí co sbalit s sebou
 
