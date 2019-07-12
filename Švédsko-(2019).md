@@ -10,7 +10,7 @@
 |Tip|Popis|Odkazy|Cesta do/z Abiska|Waypoint|
 | --- | --- | --- | --- |---|
 |Storforsen| peřeje, přírodní rezervace | https://cs.wikipedia.org/wiki/Storforsen|pobřežní|Älvsbyn|
-| Tännforsen   |Vodopád Tännforsen je nejsilnějším vodopádem ve Švédsku. Najdete jej v blízkosti města Åre.|vnitrozemská|Åre|
+| Tännforsen   |Vodopád Tännforsen je nejsilnějším vodopádem ve Švédsku. Najdete jej v blízkosti města Åre.| |vnitrozemská|Åre|
 # Odkazy
 - [Cestovatelský blog Kungsleden](http://www.ledvinovi.cz/?akce=076)
 - [Informace o stezce (PDF)](https://www.svenskaturistforeningen.se/app/uploads/2015/10/kingstrail-information.pdf) 🇬🇧 
