@@ -8,7 +8,7 @@
 
 # Tipy cestou
 |Tip|Popis|Odkazy|Cesta do/z Abiska|Waypoint|
-| --- | --- | --- | --- |---|---|
+| --- | --- | --- | --- |---|
 |Storforsen| peřeje, přírodní rezervace | https://cs.wikipedia.org/wiki/Storforsen|pobřežní|Älvsbyn|
 | Tännforsen   |Vodopád Tännforsen je nejsilnějším vodopádem ve Švédsku. Najdete jej v blízkosti města Åre.|vnitrozemská|Åre|
 # Odkazy
