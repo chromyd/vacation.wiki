@@ -3,6 +3,7 @@
 * https://www.norsebound.com/new-blog/2018/9/10/everything-on-your-doorstep
 * https://vimeo.com/285736433
 * [[Norsko (2018)]]
+
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
 # Vybavení
 * menší batoh, např.. http://bit.ly/2qFbbWi
