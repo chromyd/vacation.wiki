@@ -3,6 +3,7 @@
 * https://www.norsebound.com/new-blog/2018/9/10/everything-on-your-doorstep
 * https://vimeo.com/285736433
 * [Top 10 Places (YouTube)](https://youtu.be/EmCzANPiCSc)
+* https://www.dangerousroads.org/europe/norway.html
 * [[Norsko (2018)]]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
