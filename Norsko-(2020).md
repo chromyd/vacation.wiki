@@ -9,5 +9,7 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
 # Vybavení
 * menší batoh, např.. http://bit.ly/2qFbbWi
-* Přívěs: http://www.agados.cz/handy-8
-* Pneu Conti TKC 70 (?): https://www.continental-tires.com/motorcycle/tires/motorcycle-tires/off-road-enduro/tkc-70
+* Přívěs: http://www.agados.cz/vz-26-exclusive
+* Pneu:
+** Conti TKC 70 (?): https://www.continental-tires.com/motorcycle/tires/motorcycle-tires/off-road-enduro/tkc-70
+** Shinko 705: https://www.youtube.com/watch?v=gjtgLz1LjnE
