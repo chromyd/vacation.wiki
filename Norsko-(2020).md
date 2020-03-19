@@ -12,4 +12,5 @@
 * Přívěs: http://www.agados.cz/vz-26-exclusive
 * Pneu:
   * Conti TKC 70 (?): https://www.continental-tires.com/motorcycle/tires/motorcycle-tires/off-road-enduro/tkc-70
-  * Shinko 705: https://www.youtube.com/watch?v=gjtgLz1LjnE
+  * Shinko 705: http://www.shinkoreifen.de/motorrad/reifen/enduro.html
+  * 80/20 test: https://www.youtube.com/watch?v=gjtgLz1LjnE
