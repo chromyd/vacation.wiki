@@ -1,0 +1,1 @@
+https://www.advpulse.com/adv-rides/trans-euro-trail-tet-announced/
