@@ -7,7 +7,10 @@
 * [[Norsko (2018)]]
 
 # Místa
-
+- Jeskyně Trollkirka https://www.facebook.com/groups/182311422609389/permalink/234261444081053/
+- Trollheimen
+- Hardangervidda (gravel road from Hemsedal to Ål)
+- Trollstigen
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
 # Vybavení
