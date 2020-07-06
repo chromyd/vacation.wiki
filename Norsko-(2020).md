@@ -6,6 +6,9 @@
 * https://www.dangerousroads.org/europe/norway.html
 * [[Norsko (2018)]]
 
+# Místa
+
+
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
 # Vybavení
 * menší batoh, např.. http://bit.ly/2qFbbWi
