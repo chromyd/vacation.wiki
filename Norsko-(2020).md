@@ -10,7 +10,9 @@
 - Jeskyně Trollkirka https://www.facebook.com/groups/182311422609389/permalink/234261444081053/
 - Trollheimen
 - Hardangervidda (gravel road from Hemsedal to Ål)
-- Trollstigen
+- Trollstigen (např. trasa https://bit.ly/2t1Z03I)
+- Nærøyfjord - https://www.visitnorway.com/listings/the-unesco-nærøyfjord/12020/
+- Knutshøe (obr.)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
 # Vybavení
