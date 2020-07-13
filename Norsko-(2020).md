@@ -7,6 +7,7 @@
 * [[Norsko (2018)]]
 
 # Místa
+- Drezíny a jižní Norsko vůbec: https://realcamplife.com/jizni-norsko-stavanger-kristiansand
 - Jeskyně Trollkirka https://www.facebook.com/groups/182311422609389/permalink/234261444081053/
 - Trollheimen
 - Hardangervidda (gravel road from Hemsedal to Ål)
