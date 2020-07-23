@@ -16,6 +16,10 @@
 - Knutshøe (obr.)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/12/Jotun600.jpg)
+
+# Další tipy
+- Top 25 Offbeat Places: https://www.visitnorway.com/places-to-go/top-25-places/
+
 # Vybavení
 * menší batoh, např.. http://bit.ly/2qFbbWi
 * Přívěs: http://www.agados.cz/vz-26-exclusive
