@@ -3,6 +3,7 @@ Přehled destinací pro :heart:
 * [[Norsko (2018)]]
 * [[Švédsko (2019)]]
 * [[Norsko (2020)]]
+* [[Řecko (2021)]]
 * [[Rakousko]]
 * [[Island]]
 * [[Slovensko]]
