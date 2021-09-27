@@ -10,3 +10,5 @@ Přehled destinací pro :heart:
 * [[Belgie]]
 * [[Itálie]]
 * [[USA (2024)]]
+
+Další destinace viz Pages
