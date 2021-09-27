@@ -1,0 +1,1 @@
+Zajímavé ubytování ve stanu: https://glampinghub.com/spain/andalucia/puertoreal/pet-friendly-glamping-cadiz/?dates=10/29/2021%20-%2010/30/2021&adults=2&children=0&infants=0
