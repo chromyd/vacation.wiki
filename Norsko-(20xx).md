@@ -3,3 +3,7 @@ Trollkirka https://www.google.no/maps/place/Trollkirka/@62.8890196,7.2679969,7z/
 
 # Co můžeme zkusit znovu a jinak
 Veslfjellet s plavbou z Gjendesheimu
+
+# Jednou stopou
+Tipy pro cyklisty ale většina je vhodná i pro motorku:
+- https://www.sirasverden.no/blog/2017/10/5/norways-25-best-bike-rides
