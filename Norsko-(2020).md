@@ -1,4 +1,4 @@
-https://www.movable-type.co.uk/scripts/latlong.html
+https://github.com/chromyd/personal-wiki/wiki/Subaru-Outback
 # Itineráře
 * https://motorcycle-diaries.com/blog/trip-planner-norway-road-trip
 * https://www.norsebound.com/new-blog/2018/9/10/everything-on-your-doorstep
