@@ -1,1 +1,1 @@
-1. Kythéra 🇬🇷 ![](https://img.cncenter.cz/foto/kam-urcite-musite/Zml0LWluLzk5OXg5OTkvZmlsdGVyczpxdWFsaXR5KDg1KTpub191cHNjYWxlKCkvaW1n/4916038.jpg?v=0&st=asy-p4aOUqMG6wJawHjaRKFbhZGYD-lwuTOMRYQIRR4&ts=1600812000&e=0)
+1. Kythéra 🇬🇷 ![](https://img.cncenter.cz/foto/kam-urcite-musite/Zml0LWluLzk5OXg5OTkvZmlsdGVyczpxdWFsaXR5KDg1KTpub191cHNjYWxlKCkvaW1n/4916038.jpg?v=0&st=asy-p4aOUqMG6wJawHjaRKFbhZGYD-lwuTOMRYQIRR4&ts=1600812000&e=0) a dál Kréta
