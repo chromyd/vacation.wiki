@@ -20,3 +20,6 @@
 - Faaker See
 - https://www.idnes.cz/cestovani/kolem-sveta/tip-na-vylet-leto-rakousko-jezero-faaker-see-trojmezi-koupani-dovolena.A220625_091705_kolem-sveta_hig?zdroj=vybava_idnes
 - s možností rozšíření, Slovinsko 🇸🇮
+
+7. Island 🇮🇸
+- Outbackem islandskou divočinou
