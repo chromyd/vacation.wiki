@@ -1,4 +1,4 @@
-== Určitě
+## Určitě
 - Durmitor + Black Lake
 - Piva
 - Kotor
@@ -7,7 +7,7 @@
 - NP Biogradska Gora
 - Tara River (zip line)
 
-== Možná
+## Možná
 - Vodopád Grlja
 - Soutěska Prokletije a Savino Oko
 - Tara vrchol
