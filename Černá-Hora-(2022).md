@@ -12,6 +12,11 @@
 - Soutěska Prokletije a Savino Oko, též Oko Skakavice
 - Tara vrchol
 
-See http://www.kozlak.cz/web_srbija14/gusinje.html
+Viz http://www.kozlak.cz/web_srbija14/gusinje.html
 
-Also see [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw) (Blue Eye / Theth / AL)
+
+viz též [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw) (Blue Eye / Theth / AL)
+
+## Albánie
+- https://invest-in-albania.org/albanias-best-wild-swimming-walks/
+- https://www.wikiloc.com/hiking-trails/kryezi-ujevara-79146835
