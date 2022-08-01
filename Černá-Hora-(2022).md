@@ -13,3 +13,5 @@
 - Tara vrchol
 
 See http://www.kozlak.cz/web_srbija14/gusinje.html
+
+Also see [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw)
