@@ -1,7 +1,7 @@
 ## Určitě
 - Durmitor + Black Lake
 - Piva
-- Kotor [Speed Boat Tour 3h](https://www.tripadvisor.com/AttractionProductReview-g295381-d19350529-Ticket_Tour_Blue_Cave_Mamula_Island_Submarine_Tunnel_Lady_of_the_Rocks_3hr-Kotor_K.html)
+- Kotor ([Speed Boat Tour 3h](https://www.tripadvisor.com/AttractionProductReview-g295381-d19350529-Ticket_Tour_Blue_Cave_Mamula_Island_Submarine_Tunnel_Lady_of_the_Rocks_3hr-Kotor_K.html))
 - Ostrog Monastery
 - Ulcin pláže
 - NP Biogradska Gora
