@@ -1,4 +1,4 @@
-1. Kythéra (foto) a případně i Antikythéra a Kréta 🇬🇷 ![](https://img.cncenter.cz/foto/kam-urcite-musite/Zml0LWluLzk5OXg5OTkvZmlsdGVyczpxdWFsaXR5KDg1KTpub191cHNjYWxlKCkvaW1n/4916038.jpg?v=0&st=asy-p4aOUqMG6wJawHjaRKFbhZGYD-lwuTOMRYQIRR4&ts=1600812000&e=0) 2200 km ze Lhoty na trajekt (ca 23 hodin)
+1. Kythéra (foto) a případně i Antikythéra a Kréta anebo [Kefalonie](https://github.com/chromyd/vacation/wiki/Řecko-%282021%29) 🇬🇷 ![](https://img.cncenter.cz/foto/kam-urcite-musite/Zml0LWluLzk5OXg5OTkvZmlsdGVyczpxdWFsaXR5KDg1KTpub191cHNjYWxlKCkvaW1n/4916038.jpg?v=0&st=asy-p4aOUqMG6wJawHjaRKFbhZGYD-lwuTOMRYQIRR4&ts=1600812000&e=0) 2200 km ze Lhoty na trajekt (ca 23 hodin)
 
 2. Černá Hora 🇲🇪 viz https://undiscoveredmontenegro.com/mountains-of-montenegro/ ![](http://dusan.freeshell.org/monte-negro.jpeg) 1250 km ze Lhoty (necelých 15 hodin)
 
