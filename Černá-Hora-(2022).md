@@ -6,6 +6,7 @@
 - Ulcin pláže
 - NP Biogradska Gora
 - Tara River (zip line)
+- Žabljak [ATV Tour 5-6h](https://balkanadventure.me/activities/atv-adventure-zabljak-zabojsko-riblje-vrazje-lakes/)
 
 ## Možná
 - Vodopád Grlja
