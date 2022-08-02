@@ -20,3 +20,4 @@ viz též [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw) (Blu
 ## Albánie
 - https://invest-in-albania.org/albanias-best-wild-swimming-walks/
 - https://www.wikiloc.com/hiking-trails/kryezi-ujevara-79146835
+- http://www.blahovci.cz/index_albanie_2017_plan.html
