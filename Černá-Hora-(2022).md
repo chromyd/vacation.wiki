@@ -20,7 +20,7 @@ viz též [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw) (Blu
 ## Cesty
 - [Plav -> Rruga Gocaj (AL)](https://goo.gl/maps/MUDPk39UKnKb4pcg8)
 - [Kotor -> Cetinje](https://goo.gl/maps/qVecnUL8g1t2AcFH6)
-- [Veruša -> TT4!](https://goo.gl/maps/HwjvBJj8rCryYBHeA)
+- [Veruša -> TT4 - Rikavacko lake!](https://goo.gl/maps/HwjvBJj8rCryYBHeA)
 
 ## Albánie
 - https://invest-in-albania.org/albanias-best-wild-swimming-walks/
