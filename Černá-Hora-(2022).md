@@ -9,13 +9,17 @@
 
 ## Možná
 - Vodopád Grlja
-- Soutěska Prokletije a Savino Oko, též Oko Skakavice
+- Soutěska Prokletije a Savino Oko, též Oko Skakavice (viz cesta poblíž)
 - Tara vrchol
 
 Viz http://www.kozlak.cz/web_srbija14/gusinje.html
 
 
 viz též [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw) (Blue Eye / Theth / AL)
+
+## Cesty
+- [Plav -> Rruga Gocaj (AL)](https://goo.gl/maps/MUDPk39UKnKb4pcg8)
+- [Kotor -> Cetinje](https://goo.gl/maps/qVecnUL8g1t2AcFH6)
 
 ## Albánie
 - https://invest-in-albania.org/albanias-best-wild-swimming-walks/
