@@ -24,6 +24,7 @@ viz též [Accursed Mountains](https://www.youtube.com/watch?v=AEi2kkqKhjw) (Blu
 - [Konoba Krstac -> Hora Lovcen](https://goo.gl/maps/a2sY9dRvtvPDtDc29)
 - [Griža -> Pešića Rupa (Biogradska Gora)](https://goo.gl/maps/BV8Xxaj42dqLZxyu6)
 - [Vranjak -> Zekova Glava](https://goo.gl/maps/m6ng1F1TrU5tNCEt8)
+- Cafa Bogices / Triangle Woodhouse
 
 ## Albánie
 - https://invest-in-albania.org/albanias-best-wild-swimming-walks/
