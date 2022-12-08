@@ -5,3 +5,6 @@
 ## Známá místa
 - Staurset gård Mittet (medvědí domeček - pokud zase otevře)
 - Åndergammen (hobití domeček)
+
+## Tipy na aktivity
+- Velrybí safari (opět Svolvær?)
