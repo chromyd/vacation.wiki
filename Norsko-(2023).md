@@ -8,3 +8,4 @@
 
 ## Tipy na aktivity
 - Velrybí safari (opět Svolvær?)
+- https://www.guyontheroad.com/blog/norway-multi-day-hikes
