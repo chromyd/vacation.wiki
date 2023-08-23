@@ -4,6 +4,7 @@
 - Femundsmarka: https://www.komoot.com/tour/1045342198?share_token=arPlf9cC5aAPVM0rcDawAonrKqanq1ydiQDhagINcTbXTqLmyt&ref=wtd
 - Sarek🇸🇪: https://en.wikipedia.org/wiki/Sarek_National_Park
 - Viglesdalsvatnet, Hiafossen: https://www.facebook.com/pmelicher/posts/pfbid078nW7aY1BZDsTjWVC5c8Ne7BufiD2x3scMEDaKhNvmXNWibRe8qXEPgNQRnTYsPsl
+- Jostedalsbreen Nasjonalpark
 
 ## Známá místa
 - Staurset gård Mittet (medvědí domeček - pokud zase otevře)
