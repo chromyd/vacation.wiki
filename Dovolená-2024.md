@@ -10,7 +10,7 @@
 
 ## Do neznáma 🇵🇦
 
-**Jak**: terénním vozem 4x4 a spaní v AirBNB
+**Jak**: terénním vozem 4x4 a spaní v AirBNB (~1200 km)
 
 **Kam**: z Panama City přes indiánské rezervace na odlehlé pláže a z5
 
