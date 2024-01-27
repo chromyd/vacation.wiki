@@ -28,7 +28,7 @@
 
 **Jak**: Radovanovým Jeepem s divokým přespáváním ve stanu a v privátech
 
-**Kam**: na nám známá (Biogradska Gora, Durmitor, Oko Skakavice) i neznámá místa, jako třeba Bobotov Kuk, Babina Glava (~3500 km)
+**Kam**: na nám známá (Biogradska Gora, Durmitor, Oko Skakavice) i neznámá místa (Bobotov Kuk, Babina Glava, ...) ~3500 km
 
 **Za kolik**: ~2500 EUR (palivo, jídlo, ubytování)
 
