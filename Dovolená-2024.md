@@ -10,9 +10,9 @@
 
 ## Do neznáma 🇵🇦
 
-**Jak**: terénním vozem 4x4 a AirBNB
+**Jak**: terénním vozem 4x4 a spaní v AirBNB
 
-**Kam**: z Panama City do indiánské rezervace a z5
+**Kam**: z Panama City přes indiánské rezervace na odlehlé pláže a z5
 
 **Za kolik**: ~3000 EUR (letenky, auto, jídlo, ubytování)
 
