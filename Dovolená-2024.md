@@ -1,8 +1,11 @@
 # Kam letos na dovolenou
 
 ## Za velkou louží 🇺🇸
+
 **Jak**: na pohodlném cestovním motocyklu Indian se spaním v motelech
+
 **Kam**: z Milwaukee do Yellowstonského n.p. a z5 (~5000 km)
+
 **Za kolik**: ~4000 EUR (letenky, motorka, jídlo, ubytování)
 
 ## Do neznáma 🇵🇦
