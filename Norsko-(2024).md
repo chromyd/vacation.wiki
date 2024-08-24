@@ -7,3 +7,4 @@
 - [ ] Skageflå https://en.mapy.cz/s/pebocepuko
 - [ ] k ledovci Nigardsbreen https://ut.no/turforslag/118376/fottur-til-nigardsbreen
 - [ ] kanál pro plavení dřeva https://en.mapy.cz/s/canonupobe
+- [ ] Rondane https://ut.no/turforslag/115045/til-foten-av-rondanes-stortopper (výlet údolím, další zde: https://www.visitnorway.com/things-to-do/outdoor-activities/hiking/amazing-valley-hikes/)
