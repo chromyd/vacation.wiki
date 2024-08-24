@@ -1,5 +1,5 @@
 # Túry - kontrola Bobetka
-- Skageflå https://en.mapy.cz/s/pebocepuko
+- [ ] Skageflå https://en.mapy.cz/s/pebocepuko
 
 # Co jsme ještě neviděli
 - Bunes Strand na Lofotech (dostupné buď přívozem z Reine, nebo dlouhá tůra)
