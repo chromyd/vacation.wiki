@@ -5,3 +5,4 @@
 - [ ] Lyngen - Modré jezero https://www.outdooractive.cz/cs/route/pesi-vylet/norsko/hike-to-blavatnet-the-blue-lake/43501338
 - [ ] Varanger - Nattfjelldalen https://www.outdooractive.com/en/route/hiking-route/vadso/nattfjelldalen/56037144
 - [ ] vodopád Vettisfossen https://en.mapy.cz/s/pezacumufo
+- [ ] k ledovci Nigardsbreen https://ut.no/turforslag/118376/fottur-til-nigardsbreen
