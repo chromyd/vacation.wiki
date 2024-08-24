@@ -1,6 +1,3 @@
-# Túry - kontrola Bobetka
-- [ ] Skageflå https://en.mapy.cz/s/pebocepuko
-
 # Co jsme ještě neviděli
 - Bunes Strand na Lofotech (dostupné buď přívozem z Reine, nebo dlouhá tůra)
 - projít https://www.facebook.com/realcamplife protože moje uložené odkazy na FB už nejsou dostupné 😢
