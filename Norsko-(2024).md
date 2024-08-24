@@ -6,3 +6,4 @@
 - [ ] vodopád Vettisfossen https://en.mapy.cz/s/pezacumufo
 - [ ] Skageflå https://en.mapy.cz/s/pebocepuko
 - [ ] k ledovci Nigardsbreen https://ut.no/turforslag/118376/fottur-til-nigardsbreen
+- [ ] kanál pro plavení dřeva https://en.mapy.cz/s/canonupobe
