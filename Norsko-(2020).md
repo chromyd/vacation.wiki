@@ -28,5 +28,6 @@ https://github.com/chromyd/personal-wiki/wiki/Subaru-Outback
   * Shinko 705: http://www.shinkoreifen.de/motorrad/reifen/enduro.html
   * 80/20 test: https://www.youtube.com/watch?v=gjtgLz1LjnE
   * výborný přehled: https://www.bike-on-tour.com/testberichte/motorradreifen/heidenau-k60-scout/
-
+* Kufry:
+  * Kappa: https://www.kappamoto.com/kofferserien/MONOKEY-BEFESTIGUNGSSYSTEM/K233S
 0152-37523429
