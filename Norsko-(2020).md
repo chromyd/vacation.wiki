@@ -30,4 +30,5 @@ https://github.com/chromyd/personal-wiki/wiki/Subaru-Outback
   * výborný přehled: https://www.bike-on-tour.com/testberichte/motorradreifen/heidenau-k60-scout/
 * Kufry:
   * Kappa: https://www.kappamoto.com/kofferserien/MONOKEY-BEFESTIGUNGSSYSTEM/K233S
+
 0152-37523429
